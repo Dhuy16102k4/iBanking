@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+        "@/*": ["./*"],
+        "@config/*": ["config/*"],
+        "@models/*": ["models/*"],
+        "@controllers/*": ["controllers/*"],
+        "@routes/*": ["routes/*"],
+        "@utils/*": ["utils/*"],
+        "@middleware/*": ["middleware/*"]
+    }
+    
+  },
+  "exclude": ["node_modules"]
+  
+}
